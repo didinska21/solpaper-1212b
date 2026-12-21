@@ -54,4 +54,5 @@ beat-buy-and-hold chance at roughly **52-64%**, regime-dependent.
 
 Run it with `python3 main.py` (Python standard library only, no network,
 no clock, no random — two executions are byte-identical). The wire
-protocol is spoken by the vendored shim in `vendor/makefun_bars.py`.
+protocol is spoken by the vendored shim in `vendor/makefun_bars.py`
+(`sdk/makefun_bars.py` from the competition kit, byte-identical).
